@@ -1,16 +1,14 @@
-## Hi there 👋 I´m Samira Fanjul
-
-Aspiring Data Analyst | 17+ Years in Technology Consulting & Business Solutions
-
-Transforming data into actionable insights through SQL, Python, Excel, and Power BI.
 <!--
 **samyfs-DA/samyfs-DA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.-->
 
 <img width="1683" height="653" alt="ChatGPT Image 28 abr 2026, 12_50_09 p m" src="https://github.com/user-attachments/assets/eac6b18a-c4ca-407a-93b8-25c0cb3b0373" />
 
   </p>
+## Hi there 👋 I´m Samira Fanjul
 
-<br>
+Aspiring Data Analyst | 17+ Years in Technology Consulting & Business Solutions
+
+Transforming data into actionable insights through SQL, Python, Excel, and Power BI.
 
 # About me
 
@@ -39,14 +37,20 @@ Please feel free to contact me. I'm sharing my LinkedIn profile and email addres
 
 # Projects
 
-## Sales Data Analysis in "VentaExpress".
+## Telecom Analysis "ConnectaTel"
 
-[<img width="580" height="320" alt="Venta Express" src="https://github.com/user-attachments/assets/f68d9127-5d92-446e-a9ee-acdfa04291b2" />](https://github.com/samyfs-DA/ventaexpress.git)
+[<img width="580" height="320" alt="Connectatel" src="https://github.com/user-attachments/assets/f8c9bdbe-b6cc-40c4-959a-643bf31e9fe8" />
+](https://github.com/samyfs-DA/telecom-analysis.git)
+
+## Urban Mobility Analysis and Economic Productivity
+
+[<img width="580" height="320" alt="Miniatura tomtom" src="https://github.com/user-attachments/assets/f1d40cb5-ecd2-4c5a-abed-017251db3db9" />](https://github.com/samyfs-DA/tomtom.git)
 
 ## Financial Performance Analysis
 
 [<img width="580" height="320" alt="Miniatura AdventureWorks" src="https://github.com/user-attachments/assets/e2f322f5-56de-4b7e-b993-44fdea4996f7" />](https://github.com/samyfs-DA/adventureworks.git)
 
-## Urban Mobility Analysis and Economic Productivity
+## Sales Data Analysis in "VentaExpress".
 
-[<img width="580" height="320" alt="Miniatura tomtom" src="https://github.com/user-attachments/assets/f1d40cb5-ecd2-4c5a-abed-017251db3db9" />](https://github.com/samyfs-DA/tomtom.git)
+[<img width="580" height="320" alt="Venta Express" src="https://github.com/user-attachments/assets/f68d9127-5d92-446e-a9ee-acdfa04291b2" />](https://github.com/samyfs-DA/ventaexpress.git)
+
