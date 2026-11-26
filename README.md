@@ -4,7 +4,8 @@
 <img width="1683" height="653" alt="ChatGPT Image 28 abr 2026, 12_50_09 p m" src="https://github.com/user-attachments/assets/eac6b18a-c4ca-407a-93b8-25c0cb3b0373" />
 
   </p>
-## Hi there 👋 I´m Samira Fanjul
+
+# Hi there 👋 I´m Samira Fanjul
 
 Aspiring Data Analyst | 17+ Years in Technology Consulting & Business Solutions
 
