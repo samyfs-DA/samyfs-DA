@@ -7,7 +7,7 @@
 
 # Hi there 👋 I´m Samira Fanjul
 
-Aspiring Data Analyst | 17+ Years in Technology Consulting & Business Solutions
+Aspiring Data Analyst | Presales Telecom-IT | 20+ Years in Technology Consulting & Business Solutions
 
 Transforming data into actionable insights through SQL, Python, Excel, and Power BI.
 
