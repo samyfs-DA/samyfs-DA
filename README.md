@@ -11,6 +11,8 @@ Aspiring Data Analyst | Presales Telecom-IT | 20+ Years in Technology Consulting
 
 Transforming data into actionable insights through SQL, Python, Excel, and Power BI.
 
+📌 Language Note: While my portfolio overview is in English to reach the broader tech community, my detailed notebooks and technical documentation are primarily written in Spanish (my native language). Feel free to reach out in Spanish or basic/intermediate English!"
+
 # About me
 
 My engineering background fuels my passion for data . I translate my clients' requirements into insights and visualize them to inspire action.
