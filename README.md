@@ -9,7 +9,7 @@
 
 Data Analyst | Presales Telecom-IT | 20+ Years in Technology Consulting & Business Solutions
 
-Transforming data into actionable insights through SQL, Python, Excel, and Power BI.
+I transform data into actionable insights using SQL, Python, Excel, and Power BI.
 
 > 📌 Language Note: While my portfolio overview is in English to reach the broader tech community, my detailed notebooks and technical documentation are primarily written in Spanish (my native language). Feel free to reach out in Spanish or basic/intermediate English!
 
@@ -42,18 +42,18 @@ Please feel free to contact me. I'm sharing my LinkedIn profile and email addres
 
 ## Telecom Analysis "ConnectaTel"
 
-[<img width="580" height="320" alt="Connectatel" src="https://github.com/user-attachments/assets/f8c9bdbe-b6cc-40c4-959a-643bf31e9fe8" />
+[<img width="280" alt="Connectatel" src="https://github.com/user-attachments/assets/f8c9bdbe-b6cc-40c4-959a-643bf31e9fe8" />
 ](https://github.com/samyfs-DA/telecom-analysis.git)
 
 ## Urban Mobility Analysis and Economic Productivity
 
-[<img width="580" height="320" alt="Miniatura tomtom" src="https://github.com/user-attachments/assets/f1d40cb5-ecd2-4c5a-abed-017251db3db9" />](https://github.com/samyfs-DA/tomtom.git)
+[<img width="280" alt="Miniatura tomtom" src="https://github.com/user-attachments/assets/f1d40cb5-ecd2-4c5a-abed-017251db3db9" />](https://github.com/samyfs-DA/tomtom.git)
 
 ## Financial Performance Analysis
 
-[<img width="580" height="320" alt="Miniatura AdventureWorks" src="https://github.com/user-attachments/assets/e2f322f5-56de-4b7e-b993-44fdea4996f7" />](https://github.com/samyfs-DA/adventureworks.git)
+[<img width="280" alt="Miniatura AdventureWorks" src="https://github.com/user-attachments/assets/e2f322f5-56de-4b7e-b993-44fdea4996f7" />](https://github.com/samyfs-DA/adventureworks.git)
 
 ## Sales Data Analysis in "VentaExpress".
 
-[<img width="580" height="320" alt="Venta Express" src="https://github.com/user-attachments/assets/f68d9127-5d92-446e-a9ee-acdfa04291b2" />](https://github.com/samyfs-DA/ventaexpress.git)
+[<img width="280" alt="Venta Express" src="https://github.com/user-attachments/assets/f68d9127-5d92-446e-a9ee-acdfa04291b2" />](https://github.com/samyfs-DA/ventaexpress.git)
 
