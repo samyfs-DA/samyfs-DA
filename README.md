@@ -40,9 +40,9 @@ Please feel free to contact me. I'm sharing my LinkedIn profile and email addres
 
 # Projects
 
-| Coming Soon | Coming Soon | [<img width="280" alt="Andesretailgroup" src="https://github.com/user-attachments/assets/67f610a3-6df9-4136-a423-1e71fa74f869"/>](https://github.com/samyfs-DA/andesretailgroup-dashboard.git) <br>  `[ES \| ES]` |
+| Coming Soon | Coming Soon | [<img width="280" alt="Andesretailgroup" src="https://github.com/user-attachments/assets/67f610a3-6df9-4136-a423-1e71fa74f869"/>](https://github.com/samyfs-DA/andesretailgroup-dashboard.git) <br>  `[ES]` |
 | :---------: | :---------: | :-----: |
-| [<img width="280" alt="ABtesting" src="https://github.com/user-attachments/assets/685366ec-736d-4912-9435-34faf3df367c" />](https://github.com/samyfs-DA/abtesting) <br> `[ES \| ES]` | [<img width="280" alt="Novaretail" src="https://github.com/user-attachments/assets/f792412e-93a5-4768-9729-40ce5a8a092b" />](https://github.com/samyfs-DA/analysis-novaretail.git) <br> `[ES \| ES]` | [<img width="280" alt="Connectatel" src="https://github.com/user-attachments/assets/2227c5d2-4756-432f-82bd-e872a7710d49"/>](https://github.com/samyfs-DA/telecom-analysis.git)  <br> `[ES \| ES]` |
+| [<img width="280" alt="ABtesting" src="https://github.com/user-attachments/assets/685366ec-736d-4912-9435-34faf3df367c" />](https://github.com/samyfs-DA/abtesting) <br> `[ES]` | [<img width="280" alt="Novaretail" src="https://github.com/user-attachments/assets/f792412e-93a5-4768-9729-40ce5a8a092b" />](https://github.com/samyfs-DA/analysis-novaretail.git) <br> `[ES]` | [<img width="280" alt="Connectatel" src="https://github.com/user-attachments/assets/2227c5d2-4756-432f-82bd-e872a7710d49"/>](https://github.com/samyfs-DA/telecom-analysis.git)  <br> `[ES]` |
 | [<img width="280" alt="tomtom" src="https://github.com/user-attachments/assets/dff28169-d3d7-4ba4-b2f2-3d48c7128082" />](https://github.com/samyfs-DA/tomtom.git) <br> `[EN \| ES]` | [<img width="280" alt="Miniatura AdventureWorks" src="https://github.com/user-attachments/assets/e2f322f5-56de-4b7e-b993-44fdea4996f7" />](https://github.com/samyfs-DA/adventureworks.git) <br>  `[EN \| ES]` | [<img width="280" alt="Venta Express" src="https://github.com/user-attachments/assets/008b0c07-4205-475c-9bd0-1600d646faf6"/>](https://github.com/samyfs-DA/ventaexpress.git) <br>   `[EN \| ES]` |
 
 
