@@ -25,13 +25,12 @@ I have experience working with  **Excel, Google Sheets, SQL,** and **Python** fo
 I work with **Power BI** and **Tableau** to visualize and tell stories with data.
 
 ## Soft skills
-- Data analytics
-- Working under process
-- Result-oriented
-- Client-oriented
-- Problem-solving
-- Teamwork
-- Client attention 
+* Requirements gathering & stakeholder alignment
+* Translating business needs into technical solutions
+* Result-oriented
+* Problem-solving
+* Teamwork
+* Process-driven execution
 
 Please feel free to contact me. I'm sharing my LinkedIn profile and email address. 
 
